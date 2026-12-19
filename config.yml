@@ -68,7 +68,6 @@ homebrew_installed_packages:
   - zsh-history-substring-search
   - zsh-autosuggestions
   - nano
-  - nanorc
   - zsh
   - starship
   - tree
