@@ -74,6 +74,12 @@ homebrew_installed_packages:
   - tree
   - jq
   - mise
+  # Container runtime: Colima VM + Docker CLI (no Docker Desktop/OrbStack, no admin).
+  - colima
+  - docker
+  - docker-buildx
+  - docker-compose
+  - docker-credential-helper
 
 # Match the HOMEBREW_CASK_OPTS appdir set in .zshrc so playbook installs
 # end up in the same place as manual `brew install --cask` runs.
@@ -82,7 +88,6 @@ homebrew_cask_appdir: "{{ ansible_env.HOME }}/Applications"
 # Casks requiring installation to /Applications (system extensions, security
 # tooling) are installed by post-install.sh with an explicit --appdir override.
 homebrew_cask_apps:
-  - orbstack
   - discord
   - goland
   - webstorm
@@ -103,4 +108,3 @@ homebrew_cask_apps:
   - claude-code
   - ghostty
   - visual-studio-code
-  - docker-desktop
